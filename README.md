@@ -37,3 +37,6 @@ Abas: Resumo, Top Produtos, Faturamento Mensal, Dados Tratados, Gráficos
 
 ## Tecnologias
 Python, pandas, matplotlib, openpyxl
+
+# Autor 
+Nome: Nicole S. Damaceno Linkedln: https://www.linkedin.com/in/nicole-s-damaceno-182886363/
